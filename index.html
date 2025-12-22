@@ -4,26 +4,29 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>projeto fullstack</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
+    <header class="cabecalho-principal">
         <h1>Olá, eu sou João!</h1>
-        <p>Estudante fulstack e apaixonado por tecnologia!</p>
+        <p>Estudante fullstack e apaixonado por tecnologia!</p>
     </header>
 
     <nav>
-      <ul>
-        <li> <a href="#"></a>Sobre</li>
-        <li> <a href="#"></a>Projetos</li>
-        <li> <a href="#"></a>Contato</li>
+      <ul id="lista">
+        <li class="link"> <a href="#sobre"></a>Sobre</li>
+        <li class="link"> <a href="#projetos"></a>Projetos</li>
+        <li class="link"> <a href="#contato"></a>Contato</li>
       </ul>
     </nav>
     
     <main>
-        <section>
+        <section class="conteudo">
             <h1>Sobre mim</h1>
-            <p>Sou estudante de Desenvolvimento fullstack e estou aprendendo tecnologias como 
-               HTML, CSS e Javascript. Tenho interesse em criar aplicações modernas e escálaveis , 
+
+            <p>Sou estudante de Desenvolvimento fullstack e estou aprendendo tecnologias como <br> 
+               HTML, CSS e Javascript.<br> 
+               Tenho interesse em criar aplicações modernas e escálaveis , 
                sempre aplicando boas práticas de programação e design responsivo.
                
             <p>Minha trajetória acadêmica inclui cursos voltados para lógica de programção, fundamentos 
@@ -34,9 +37,37 @@
                para solucões inovadoras e impactantes.</p>
         </section>
 
-        <footer>
-            <p>Todos os direitos reservados a João Batista</p>
-        </footer>
+    <footer id="rodape">
+        <p>Feito por João Batista</p>
+
+        <form action="resultado.html" method="get">
+            <label for="nome-completo">Nome</label>
+            <input type="text" name="nome-completo">
+
+            <label for="idade">Idade</label>
+            <input type="number" name="idade" id="idade" step="1" max="120" min="0">
+
+            <Label for="paises">Países</Label>
+            <select name="paises" id="paises">
+                <option value="usa">USA</option>
+                <option value="bra">BRA</option>
+                <option value="chi">CHI</option>
+            </select>
+
+            <div>
+               <input type="radio" name="sangue" id="sangueO" value="o">
+               <label for="sangue">O</label>
+
+               <input type="radio" name="sangue" id="sangueA" value="a">
+               <label for="sangue">A</label>
+
+               <input type="radio" name="sangue" id="sangueB" value="b">
+               <label for="sangue">B</label>
+            </div>
+
+            <input type="submit" id="botao">
+        </form>
+    </footer>
     </main>
 
 </body>
